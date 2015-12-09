@@ -1,5 +1,7 @@
-Binlog Retrieval
-================
+Introduction
+------------
+
+Describe the rationale of binlog retrieval
 
 .. code-block:: c
 
