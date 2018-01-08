@@ -1,0 +1,17 @@
+| Introduction_
+| `Compiling libdrizzle-redux`_
+|
+| Code Examples:
+| `Buffered results`_
+| `Unbuffered results`_
+| `Prepared statements`_
+| `Event Callback`_
+| `Binlog retrieval`_
+
+.. _Introduction: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Introduction
+.. _Compiling libdrizzle-redux: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Compiling-Libdrizzle-Redux
+.. _Buffered results: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Buffered-Results
+.. _Unbuffered results: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Unbuffered-Results
+.. _Prepared statements: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Prepared-Statements
+.. _Event Callback: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Event-Callback
+.. _Binlog retrieval: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Binlog-Retrieval
