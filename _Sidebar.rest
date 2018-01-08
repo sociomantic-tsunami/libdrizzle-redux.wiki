@@ -1,4 +1,5 @@
 | `Compiling libdrizzle-redux`_
+| `Contribuing to libdrizzle-redux`_
 |
 | Code Examples:
 | `Buffered results`_
@@ -8,6 +9,7 @@
 | `Binlog retrieval`_
 
 .. _Compiling libdrizzle-redux: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Compiling-Libdrizzle-Redux
+.. _Contribuing to libdrizzle-redux: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Contributing
 .. _Buffered results: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Buffered-Results
 .. _Unbuffered results: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Unbuffered-Results
 .. _Prepared statements: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Prepared-Statements
