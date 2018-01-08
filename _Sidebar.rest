@@ -1,4 +1,3 @@
-| Introduction_
 | `Compiling libdrizzle-redux`_
 |
 | Code Examples:
@@ -8,7 +7,6 @@
 | `Event Callback`_
 | `Binlog retrieval`_
 
-.. _Introduction: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Introduction
 .. _Compiling libdrizzle-redux: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Compiling-Libdrizzle-Redux
 .. _Buffered results: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Buffered-Results
 .. _Unbuffered results: https://github.com/sociomantic-tsunami/libdrizzle-redux/wiki/Unbuffered-Results
